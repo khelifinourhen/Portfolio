@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="JetBrains Mono,monospace">
+  <rect width="800" height="600" fill="#151515"/>
+  <g stroke="rgba(255,255,255,.05)">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M0 500H800M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600M600 0V600M700 0V600"/>
+  </g>
+  <!-- laptop -->
+  <rect x="300" y="110" width="420" height="280" rx="16" fill="#222" stroke="#555" stroke-width="3"/>
+  <rect x="320" y="130" width="380" height="240" rx="6" fill="#1b1b1b"/>
+  <circle cx="510" cy="121" r="5" fill="#d41f66"/>
+  <path d="M270 392H750L728 420H292Z" fill="#333"/>
+  <!-- page lines on screen -->
+  <g fill="#3a3a3a">
+    <rect x="345" y="150" width="230" height="14" rx="4" fill="#4a4a4a"/>
+    <rect x="345" y="180" width="320" height="8" rx="4"/>
+    <rect x="345" y="198" width="290" height="8" rx="4"/>
+    <rect x="345" y="216" width="305" height="8" rx="4"/>
+    <rect x="345" y="244" width="150" height="80" rx="6" fill="#2e2e2e"/>
+    <rect x="510" y="250" width="150" height="8" rx="4"/>
+    <rect x="510" y="268" width="130" height="8" rx="4"/>
+    <rect x="510" y="286" width="145" height="8" rx="4"/>
+    <rect x="345" y="340" width="300" height="8" rx="4"/>
+  </g>
+  <!-- scrollbar -->
+  <rect x="682" y="140" width="8" height="220" rx="4" fill="#2a2a2a"/>
+  <rect x="682" y="196" width="8" height="70" rx="4" fill="#d41f66"/>
+  <path d="M640 165l12-14 12 14M640 345l12 14 12-14" stroke="#d41f66" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- hand pinch -->
+  <g transform="translate(140 300)" stroke-linecap="round" fill="none">
+    <path d="M-30 120V40Q-30 20-12 20Q4 20 4 40V60" stroke="#ddd" stroke-width="14"/>
+    <path d="M4 60V10Q4-10 22-10Q40-10 40 10V70" stroke="#ddd" stroke-width="14"/>
+    <path d="M-30 70Q-60 40-58 10Q-56-14-30-6" stroke="#ddd" stroke-width="14"/>
+    <circle cx="-26" cy="-8" r="9" fill="#d41f66" stroke="none"/>
+    <circle cx="22" cy="-14" r="9" fill="#d41f66" stroke="none"/>
+    <path d="M-26-8L22-14" stroke="#d41f66" stroke-width="3" stroke-dasharray="6 6"/>
+    <path d="M90-40V-110M76-96l14-14 14 14" stroke="#7CFF6B" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M90 60V130M76 116l14 14 14-14" stroke="#7CFF6B" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <text x="140" y="478" fill="#aaa" font-size="18" text-anchor="middle">pinch + move</text>
+  <!-- eye -->
+  <g transform="translate(140 130)">
+    <path d="M-70 0Q0-56 70 0Q0 56-70 0Z" fill="#222" stroke="#ddd" stroke-width="5"/>
+    <circle r="20" fill="#d41f66"/><circle r="8" fill="#151515"/>
+  </g>
+  <text x="140" y="205" fill="#aaa" font-size="18" text-anchor="middle">blink (EAR)</text>
+  <!-- labels -->
+  <text x="320" y="470" fill="#d41f66" font-size="20" font-weight="700">MediaPipe</text>
+  <text x="460" y="470" fill="#fff" font-size="20">→ OpenCV → PyAutoGUI</text>
+  <text x="320" y="520" fill="#666" font-size="16">webcam · hands-free scrolling</text>
+</svg>
